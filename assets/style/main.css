@@ -1,0 +1,91 @@
+nav{
+           background-color:black;
+           display:flex;
+           justify-content:center;
+           align-items:center;
+           padding:20px 5px;
+        }
+
+        nav ul{
+        display:flex;
+        list-style-type:none;
+
+        }
+ nav ul li{
+        margin:0 20px;
+
+          }
+
+        nav ul li a{
+        text-decoration:none;
+        color:white;
+        font-weight:bold;
+        font-size:20px;
+        }
+
+        nav ul li a:hover{
+        background-color:none;
+        color:red;
+        padding:10px 20px;
+        border-radius:20px;
+        }
+         .hero-text{
+        color:white;
+        font-size:36px;
+        font-weight:bold;
+        text-align:center;
+        text-decoration:none;
+        position:relative;
+        top:50%;
+        transform:translateY(-50%);
+        }
+
+        body{
+        background-color:black;
+        }
+        .logo {
+        font-size:24px;
+
+        }
+
+
+         .hero-text1{
+        color:white;
+        font-size:30px;
+        font-weight:none;
+        text-align:center;
+        text-decoration:none;
+        position:relative;
+        top:50%;
+        transform:translateY(-50%);
+        }
+          .hero-image{
+          background-image: url ("https://media.istockphoto.com/id/1017296544/photo/testing-software.jpg?s=612x612&w=0&k=20&c=9K02VDBeVtaLCThLojKphZpZ6x8o7DUi3UQ4r1tTmQU=");
+          background-size:cover;
+          background-position:center;
+          height:570px;
+          border-radius:15px;
+          margin:20px;
+         }
+         span{
+            color: red;
+            border-bottom: 2px solid;
+         }
+         .button-start {
+            background: red;
+            padding: 10px 25px;
+            border-radius: 20px;
+            border: none;
+            color: white;
+            cursor: pointer;
+            font-size:30 px;
+            }
+            .hero {
+            height: 100vh;
+            background: linear-gradient(to right, rgba(0,0,0,0.9) 30%, rgba(0,0,0,0.2) 100%),
+                        url('https://media.istockphoto.com/id/1017296544/photo/testing-software.jpg?s=612x612&w=0&k=20&c=9K02VDBeVtaLCThLojKphZpZ6x8o7DUi3UQ4r1tTmQU=') no-repeat center right;
+            background-size: cover;
+            color: white;
+            display: flex;
+            flex-direction: column;
+        }
